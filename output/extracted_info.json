@@ -1,0 +1,36 @@
+{
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "phone": "+91-9876543210",
+    "skills": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Communication",
+        "Problem Solving"
+    ],
+    "experience_summary": [
+        "Data Analyst with 3 years of experience in SQL, Python, Excel, dashboarding and reporting."
+    ],
+    "education": [
+        {
+            "degree": "B.Tech",
+            "major": "Computer Science",
+            "year": 2021
+        }
+    ],
+    "recommendations": [],
+    "experience": [
+        {
+            "company": "ABC Corp",
+            "role": "Data Analyst",
+            "duration": "2021\u20132024",
+            "responsibilities": [
+                "Created dashboards",
+                "Performed data cleaning and analysis"
+            ]
+        }
+    ]
+}

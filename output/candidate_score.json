@@ -1,0 +1,42 @@
+{
+    "name": "John Doe",
+    "email": "john.doe@gmail.com",
+    "phone": "+91-9876543210",
+    "skills": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Communication",
+        "Problem Solving"
+    ],
+    "experience_summary": [
+        "Data Analyst with 3 years of experience in SQL, Python, Excel, dashboarding and reporting."
+    ],
+    "education": [
+        {
+            "degree": "B.Tech",
+            "major": "Computer Science",
+            "year": 2021
+        }
+    ],
+    "recommendations": [],
+    "experience": [
+        {
+            "company": "ABC Corp",
+            "role": "Data Analyst",
+            "duration": "2021\u20132024",
+            "responsibilities": [
+                "Created dashboards",
+                "Performed data cleaning and analysis"
+            ]
+        }
+    ],
+    "skills_match": 9,
+    "experience_match": 10,
+    "education_match": 8,
+    "overall_candidate_score": 27,
+    "justification": "The candidate possesses the required skills (SQL, Python, Power BI, Data Cleaning, Dashboarding) and has the necessary experience (3 years) as a Data Analyst. The educational background is also relevant.",
+    "hiring_recommendation": "Strong Fit"
+}

@@ -1,0 +1,16 @@
+Name: John Doe
+Email: john.doe@gmail.com
+Phone: +91-9876543210
+
+Professional Summary:
+Data Analyst with 3 years of experience in SQL, Python, Excel, dashboarding and reporting.
+
+Experience:
+- Data Analyst at ABC Corp (2021–2024)
+  • Created dashboards
+  • Performed data cleaning and analysis
+
+Education:
+B.Tech in Computer Science, 2021
+
+Skills: Python, Pandas, SQL, Power BI, Excel, Communication, Problem Solving

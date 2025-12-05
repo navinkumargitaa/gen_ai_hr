@@ -1,0 +1,10 @@
+Based on the extracted resume data and the job description:
+
+- Score skills match (0–10)
+- Score experience match (0–10)
+- Score education match (0–10)
+- Overall candidate score (0–30)
+- Write a brief justification
+- Provide hiring recommendation: Strong Fit / Moderate Fit / Weak Fit
+
+Return as JSON.

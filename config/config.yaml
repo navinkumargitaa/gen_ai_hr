@@ -1,0 +1,5 @@
+gemini_api_key: "AIzaSyBjr0MHcbCibIzGpUh5yL41HSmaPDGO4hY"
+
+model: "gemini-2.0-flash"   # free model
+temperature: 0.2
+max_output_tokens: 2000

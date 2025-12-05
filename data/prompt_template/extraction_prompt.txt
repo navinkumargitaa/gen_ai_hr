@@ -1,0 +1,12 @@
+Extract the following information from the resume:
+
+1. Full Name  
+2. Email  
+3. Phone  
+4. Education (degree, institution, graduation year)  
+5. Skills (technical + soft)  
+6. Work Experience (company, role, duration, responsibilities)  
+7. Certifications  
+8. Summary in 5 bullet points
+
+Return output as JSON.
